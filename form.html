@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply Now - Online Job Application</title>
+    <style>
+        :root {
+            --primary: #00d2ff;
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f8fafc;
+            --accent: #3a7bd5;
+        }
+
+        * { box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding-bottom: 50px;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(30, 41, 59, 0.9);
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            position: sticky;
+            top: 0;
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+        }
+
+        nav a { color: white; text-decoration: none; font-weight: bold; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .form-card {
+            background: var(--card);
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+            border-top: 5px solid var(--primary);
+        }
+
+        h1, h2 { text-align: center; color: var(--primary); }
+        p.subtitle { text-align: center; color: #94a3b8; margin-bottom: 30px; }
+
+        input, select, button {
+            width: 100%;
+            padding: 14px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #334155;
+            background: #0f172a;
+            color: white;
+            font-size: 16px;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 8px rgba(0, 210, 255, 0.3);
+        }
+
+        button {
+            background: linear-gradient(to right, var(--primary), var(--accent));
+            color: #0f172a;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        button:hover { transform: translateY(-2px); opacity: 0.9; }
+
+        #message {
+            text-align: center;
+            font-weight: bold;
+            margin: 15px 0;
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+        /* Applicant List Styling */
+        .list-section { margin-top: 40px; }
+
+        ul { list-style: none; padding: 0; }
+
+        li {
+            background: #334155;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 12px;
+            border-left: 5px solid var(--primary);
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        strong { color: var(--primary); font-size: 1.1rem; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="advatages.html">Pros & Cons</a>
+    <a href="form.html" style="color: var(--primary);">Apply Now</a>
+</nav>
+
+<div class="container">
+    <div class="form-card">
+        <h1>Job Application</h1>
+        <p class="subtitle">Join our professional team today</p>
+
+        <form id="jobForm">
+            <input type="text" id="name" placeholder="Full Name">
+            <input type="email" id="email" placeholder="Email Address">
+            <input type="number" id="phone" placeholder="Phone Number (e.g. 61xxxxxx)">
+
+            <select id="position">
+                <option value="">Select Job Position</option>
+                <option>Web Developer</option>
+                <option>Accountant</option>
+                <option>Designer</option>
+                <option>Marketing Officer</option>
+            </select>
+
+            <input type="number" id="experience" placeholder="Years of Experience">
+
+            <button type="submit">Submit Application</button>
+        </form>
+
+        <p id="message"></p>
+    </div>
+
+    <div class="list-section">
+        <h2>Submitted Applications</h2>
+        <ul id="applicantList"></ul>
+    </div>
+</div>
+
+  <script src="scriot.js"></script>
+
+
+</body>
+</html>

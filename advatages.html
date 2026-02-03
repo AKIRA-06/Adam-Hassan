@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis - Pros & Cons</title>
+    <style>
+        :root {
+            --green: #2ecc71;
+            --red: #e74c3c;
+            --bg: #0f172a;
+            --card: #1e293b;
+            --text: #f8fafc;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+        }
+
+        nav {
+            background: #1e293b;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+
+        /* Qaybta sawirka oo hadda ah mid taagan (Static) */
+        .header-section {
+            text-align: center;
+            padding: 120px 20px;
+            /* Sawirka dadka wada hadlaya oo ah mid dabiici u dhaqaaqa */
+            background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.75)), 
+                        url('https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            /* Halkan waxaa laga saaray background-attachment: fixed; si uusan u dareemin dhaq-dhaqaaq gaar ah */
+        }
+
+        .header-section h1 {
+            font-size: 3.2rem;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 3px 3px 15px rgba(0,0,0,0.6);
+        }
+
+        .container { max-width: 1000px; margin: 40px auto; padding: 20px; }
+
+        .comparison-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .box {
+            flex: 1;
+            min-width: 320px;
+            background: var(--card);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .box h2 { font-size: 1.8rem; margin-bottom: 20px; text-align: center; }
+        
+        .pros h2 { color: var(--green); }
+        .cons h2 { color: var(--red); }
+
+        ul { list-style: none; padding: 0; }
+        ul li { 
+            margin: 18px 0; 
+            padding-left: 30px; 
+            position: relative; 
+            color: #cbd5e1;
+            line-height: 1.5;
+        }
+        
+        .pros li::before { content: '✔'; position: absolute; left: 0; color: var(--green); font-weight: bold; }
+        .cons li::before { content: '✘'; position: absolute; left: 0; color: var(--red); font-weight: bold; }
+
+        .summary {
+            margin-top: 40px;
+            text-align: center;
+            background: rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 10px;
+            font-style: italic;
+            border-left: 4px solid #00d2ff;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="advatages.html" style="color: #00d2ff;">Pros & Cons</a>
+    <a href="form.html">Apply Now</a>
+</nav>
+
+<div class="header-section">
+    <h1>Strategic Analysis</h1>
+    <p>Professional Discussion on Modern Recruitment Challenges</p>
+</div>
+
+<div class="container">
+    <div class="comparison-wrapper">
+        <div class="box pros">
+            <h2>The Advantages (Pros)</h2>
+            <ul>
+                <li><strong>Eco-Friendly:</strong> Eliminates the need for thousands of paper resumes.</li>
+                <li><strong>Cost Effective:</strong> Reduces administrative costs and logistics.</li>
+                <li><strong>Accessibility:</strong> Applicants can apply 24/7 from any device.</li>
+                <li><strong>Instant Organization:</strong> Profiles are automatically categorized by skill.</li>
+            </ul>
+        </div>
+
+        <div class="box cons">
+            <h2>The Challenges (Cons)</h2>
+            <ul>
+                <li><strong>Technical Issues:</strong> System crashes or internet connectivity problems.</li>
+                <li><strong>Digital Divide:</strong> Some qualified candidates may lack computer literacy.</li>
+                <li><strong>Information Overload:</strong> HR might receive too many unqualified "spam" applications.</li>
+                <li><strong>Security Risks:</strong> Potential data breaches if the system is not well-protected.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="summary">
+        "Despite the challenges, 95% of Fortune 500 companies rely on online applications to streamline their talent acquisition."
+    </div>
+</div>
+
+</body>
+</html>
